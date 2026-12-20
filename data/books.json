@@ -4,290 +4,436 @@
     "author": "Paulo Coelho",
     "image": "images/books/cover-01.jpg",
     "photo": "images/books/01.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Fiction",
+      "Spirituality & Philosophy"
+    ]
   },
   {
     "title": "The Subtle Art of Not Giving a F*ck",
     "author": "Mark Manson",
     "image": "images/books/cover-02.jpg",
     "photo": "images/books/02.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth"
+    ]
   },
   {
     "title": "You Are a Badass",
     "author": "Jen Sincero",
     "image": "images/books/cover-03.jpg",
     "photo": "images/books/03.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth"
+    ]
   },
   {
     "title": "The Miracle Morning",
     "author": "Hal Elrod",
     "image": "images/books/cover-04.jpg",
     "photo": "images/books/04.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth"
+    ]
   },
   {
     "title": "Barking Up the Wrong Tree",
     "author": "Eric Barker",
     "image": "images/books/cover-05.jpg",
     "photo": "images/books/05.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth"
+    ]
   },
   {
     "title": "Start with Why",
     "author": "Simon Sinek",
     "image": "images/books/cover-06.jpg",
     "photo": "images/books/06.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Business & Leadership"
+    ]
   },
   {
     "title": "Ikigai",
     "author": "Héctor García and Francesc Miralles",
     "image": "images/books/cover-07.jpg",
     "photo": "images/books/07.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth",
+      "Spirituality & Philosophy"
+    ]
   },
   {
     "title": "Atomic Habits",
     "author": "James Clear",
     "image": "images/books/cover-08.jpg",
     "photo": "images/books/08.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth"
+    ]
   },
   {
     "title": "Dark Territory",
     "author": "Fred Kaplan",
     "image": "images/books/cover-09.jpg",
     "photo": "images/books/09.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Cybersecurity",
+      "Politics & History"
+    ]
   },
   {
     "title": "Countdown to Zero Day",
     "author": "Kim Zetter",
     "image": "images/books/cover-10.jpg",
     "photo": "images/books/10.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Cybersecurity",
+      "Politics & History"
+    ]
   },
   {
     "title": "Mossad",
     "author": "Michael Bar-Zohar and Nissim Mishal",
     "image": "images/books/cover-11.jpg",
     "photo": "images/books/11.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Politics & History",
+      "Espionage & Crime"
+    ]
   },
   {
     "title": "The Great Indian Diet",
     "author": "Shilpa Shetty and Luke Coutinho",
     "image": "images/books/cover-12.jpg",
     "photo": "images/books/12.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Health & Wellness"
+    ]
   },
   {
     "title": "The Power of Posture",
     "author": "Renu Mahtani",
     "image": "images/books/cover-13.jpg",
     "photo": "images/books/13.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Health & Wellness"
+    ]
   },
   {
     "title": "The Perfect Weapon",
     "author": "David E. Sanger",
     "image": "images/books/cover-14.jpg",
     "photo": "images/books/14.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Cybersecurity",
+      "Politics & History"
+    ]
   },
   {
     "title": "The Courage to Be Disliked",
     "author": "Ichiro Kishimi and Fumitake Koga",
     "image": "images/books/cover-15.jpg",
     "photo": "images/books/15.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth",
+      "Spirituality & Philosophy"
+    ]
   },
   {
     "title": "The Personal MBA",
     "author": "Josh Kaufman",
     "image": "images/books/cover-16.jpg",
     "photo": "images/books/16.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Business & Leadership"
+    ]
   },
   {
     "title": "Leaders Eat Last",
     "author": "Simon Sinek",
     "image": "images/books/cover-17.jpg",
     "photo": "images/books/17.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Business & Leadership"
+    ]
   },
   {
     "title": "How to Avoid a Climate Disaster",
     "author": "Bill Gates",
     "image": "images/books/cover-18.jpg",
     "photo": "images/books/18.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Science & Environment"
+    ]
   },
   {
     "title": "I Am a Troll",
     "author": "Swati Chaturvedi",
     "image": "images/books/cover-19.jpg",
     "photo": "images/books/19.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Politics & History"
+    ]
   },
   {
     "title": "Chanakya Neeti",
     "author": "Radhakrishnan Pillai",
     "image": "images/books/cover-20.jpg",
     "photo": "images/books/20.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Spirituality & Philosophy"
+    ]
   },
   {
     "title": "The Psychology of Money",
     "author": "Morgan Housel",
     "image": "images/books/cover-21.jpg",
     "photo": "images/books/21.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Money & Finance",
+      "Personal Growth"
+    ]
   },
   {
     "title": "This Is How They Tell Me the World Ends",
     "author": "Nicole Perlroth",
     "image": "images/books/cover-22.jpg",
     "photo": "images/books/22.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Cybersecurity",
+      "Espionage & Crime"
+    ]
   },
   {
     "title": "Smokeless War",
     "author": "Manoj Kewalramani",
     "image": "images/books/cover-24.jpg",
     "photo": "images/books/24.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Politics & History"
+    ]
   },
   {
     "title": "Let’s Talk Money",
     "author": "Monika Halan",
     "image": "images/books/cover-25.jpg",
     "photo": "images/books/25.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Money & Finance"
+    ]
   },
   {
     "title": "The Almanack of Naval Ravikant",
     "author": "Eric Jorgenson",
     "image": "images/books/cover-26.jpg",
     "photo": "images/books/26.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth",
+      "Money & Finance"
+    ]
   },
   {
     "title": "Think Like a Monk",
     "author": "Jay Shetty",
     "image": "images/books/cover-27.jpg",
     "photo": "images/books/27.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth",
+      "Spirituality & Philosophy"
+    ]
   },
   {
     "title": "Tuesdays with Morrie",
     "author": "Mitch Albom",
     "image": "images/books/cover-28.jpg",
     "photo": "images/books/28.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Biography & Memoir"
+    ]
   },
   {
     "title": "The Five People You Meet in Heaven",
     "author": "Mitch Albom",
     "image": "images/books/cover-29.jpg",
     "photo": "images/books/29.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Fiction"
+    ]
   },
   {
     "title": "For One More Day",
     "author": "Mitch Albom",
     "image": "images/books/cover-30.jpg",
     "photo": "images/books/30.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Fiction"
+    ]
   },
   {
     "title": "The Time Keeper",
     "author": "Mitch Albom",
     "image": "images/books/cover-31.jpg",
     "photo": "images/books/31.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Fiction"
+    ]
   },
   {
     "title": "The Stranger in the Lifeboat",
     "author": "Mitch Albom",
     "image": "images/books/cover-32.jpg",
     "photo": "images/books/32.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Fiction"
+    ]
   },
   {
     "title": "The Way to Love",
     "author": "Anthony de Mello",
     "image": "images/books/cover-33.jpg",
     "photo": "images/books/33.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Spirituality & Philosophy"
+    ]
   },
   {
     "title": "We Are Displaced",
     "author": "Malala Yousafzai",
     "image": "images/books/cover-34.jpg",
     "photo": "images/books/34.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Biography & Memoir"
+    ]
   },
   {
     "title": "Dark Wire",
     "author": "Joseph Cox",
     "image": "images/books/cover-35.jpg",
     "photo": "images/books/35.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Cybersecurity",
+      "Espionage & Crime"
+    ]
   },
   {
     "title": "The Lazarus Heist",
     "author": "Geoff White",
     "image": "images/books/cover-36.jpg",
     "photo": "images/books/36.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Cybersecurity",
+      "Espionage & Crime"
+    ]
   },
   {
     "title": "Winning the War in Your Mind",
     "author": "Craig Groeschel",
     "image": "images/books/cover-37.jpg",
     "photo": "images/books/37.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Personal Growth"
+    ]
   },
   {
     "title": "Rinsed",
     "author": "Geoff White",
     "image": "images/books/cover-38.jpg",
     "photo": "images/books/38.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Money & Finance",
+      "Espionage & Crime"
+    ]
   },
   {
     "title": "Red Notice",
     "author": "Bill Browder",
     "image": "images/books/cover-39.jpg",
     "photo": "images/books/39.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Biography & Memoir",
+      "Money & Finance",
+      "Espionage & Crime"
+    ]
   },
   {
     "title": "The Anatomy of the Swipe",
     "author": "Ahmed Siddiqui",
     "image": "images/books/cover-40.jpg",
     "photo": "images/books/40.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Money & Finance",
+      "Technology & AI"
+    ]
   },
   {
     "title": "The Spy and the Traitor",
     "author": "Ben Macintyre",
     "image": "images/books/spy.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Biography & Memoir",
+      "Espionage & Crime"
+    ]
   },
   {
     "title": "Empire of AI",
     "author": "Karen Hao",
     "image": "images/books/empire.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Technology & AI",
+      "Politics & History"
+    ]
   },
   {
     "title": "The Infinity Machine",
     "author": "Sebastian Mallaby",
     "image": "images/books/infinity.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Technology & AI",
+      "Biography & Memoir"
+    ]
   }
 ]

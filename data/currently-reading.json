@@ -3,6 +3,9 @@
     "title": "Protocols",
     "author": "Andrew D. Huberman",
     "image": "images/books/protocols.jpg",
-    "image_type": "cover"
+    "image_type": "cover",
+    "genres": [
+      "Health & Wellness"
+    ]
   }
 ]
