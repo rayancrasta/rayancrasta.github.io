@@ -25,7 +25,7 @@
             {{ $rss = readFile $feedPath | transform.Unmarshal }}
             {{ $rssFound = true }}
         {{ else if ne hugo.Environment "production" }}
-            {{ $remote := try (resources.GetRemote $feedURL (dict "headers" (dict "User-Agent" "Mozilla/5.0 (compatible; Hugo; +https://rayancrasta.com/)"))) }}
+            {{ $remote := try (resources.GetRemote $feedURL (dict "headers" (dict "User-Agent" "Mozilla/5.0 (compatible; Hugo; +https://rayancrasta.github.io/)"))) }}
             {{ if not $remote.Err }}
                 {{ with $remote.Value }}
                     {{ $rss = . | transform.Unmarshal }}
