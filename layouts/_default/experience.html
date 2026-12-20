@@ -18,6 +18,9 @@
     <div class="absolute -left-1.5 top-0 w-2 h-2 bg-gray-700 rounded-full"></div>
     <div class="p-4 md:p-6 rounded-lg bg-[#121212] transition-all duration-300">
                     <div class="flex-grow">
+                        {{ with .logo }}
+                            <div class="company-logo"><img src="{{ . | relURL }}" alt="" loading="lazy"></div>
+                        {{ end }}
                         {{ if .company }}
                             <div class="text-gray-400 text-lg sm:text-xl font-medium">{{ .company }}</div>
                         {{ end }}
@@ -30,7 +33,7 @@
 
                         {{ if .responsibilities }}
                         <div class="mt-4">
-                            <h4 class="text-base sm:text-lg font-medium text-gray-200 mb-3">Key Responsibilities:</h4>
+                            <h4 class="text-base sm:text-lg font-medium text-gray-200 mb-3">Key Contributions:</h4>
                             <ul class="list-none space-y-3">
                                 {{ range .responsibilities }}
                                 <li class="text-gray-300 text-base sm:text-lg flex items-start">
@@ -85,6 +88,9 @@
                     <div class="absolute -left-1.5 top-0 w-2 h-2 bg-gray-700 rounded-full"></div>
                     <div class="p-6 rounded-lg bg-[#121212] transition-all duration-300">
                         <div class="flex-grow">
+                            {{ with .logo }}
+                            <div class="company-logo"><img src="{{ . | relURL }}" alt="" loading="lazy"></div>
+                            {{ end }}
                             <div class="text-gray-400 text-lg sm:text-xl font-medium">{{ .institution }}</div>
                             <div class="flex flex-col md:flex-row md:items-center gap-1 mb-2">
                                 <h3 class="text-xl sm:text-2xl font-semibold text-gray-100">{{ .degree }}</h3>
@@ -112,6 +118,8 @@
 </div>
 
 <style>
+    .company-logo { display: inline-flex; align-items: center; justify-content: center; background: white; border-radius: 0.4rem; padding: 0.5rem; margin-bottom: 1rem; }
+    .company-logo img { width: 8rem; height: 2.75rem; object-fit: contain; }
     .prose {
         @apply text-gray-300;
         font-size: 1.25rem;

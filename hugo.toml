@@ -32,6 +32,7 @@ x_username = "rayan_crasta"
 # Added Education Section
 [[params.education]]
 institution = "University of Leicester"
+logo = "/images/education/leicester.jpg"
 degree = "MSc Cloud Computing"
 period = "Sep 2023 - Sep 2024"
 location = "Leicester, United Kingdom"
@@ -39,6 +40,7 @@ location = "Leicester, United Kingdom"
 
 [[params.education]]
 institution = "University of Mumbai"
+logo = "/images/education/mumbai.svg"
 degree = "B.E in Information Technology"
 period = "Aug 2017 - May 2021"
 location = "Mumbai, India" 
@@ -47,36 +49,43 @@ location = "Mumbai, India"
 company = "Skipton Building Society"
 role = "Software Engineer"
 period = "Jul 2025 - Present"
+logo = "/images/company/skipton.svg"
 description = "Contributing to the next Skipton banking experience through mobile-first engineering and productivity tooling."
 responsibilities = [
-    "Contributed to development of the new Skipton mobile app in React Native, integrating Ping Identity for secure customer journeys and onboarding flows.",
-    "Implemented and maintained customer workflows that helped 50,000+ customers migrate to the refreshed experience while ensuring compliance and performance.",
+    "Contributed to the development of Skipton’s mobile app and web experience, using React Native and integrating Ping Identity into secure mobile customer journeys and onboarding flows.",
+    "Implemented and maintained customer workflows that helped 200,000+ customers migrate to the refreshed experience while ensuring compliance and performance.",
     "Correlated app, API, and backend logs to investigate production issues and resolve customer-impacting problems quickly.",
-    "Built internal systems and AI-native developer tooling to automate repetitive tasks and surface insights that increase overall team productivity."
+    "Led the development of internal tools and products now used by the team to address workflow bottlenecks and improve productivity.",
+    "Contributed to the AI-native workflow group, helping advance AI adoption in developer workflows across the company."
 ]
 
 [[params.experience]]
 company = "Tata Consultancy Services"
 role = "Assistant Systems Engineer"
 period = "Jun 2021 - Aug 2023 :  Mumbai, India"
-logo = "/images/company/ipsum.png"
+logo = "/images/company/tcs.svg"
 description = "Implemented server security configurations, supported frontend web development, and assisted with data encryption and transfer processes, contributing to improved system efficiency and security compliance."
 responsibilities = [
-    "Automated security hardening and configuration of 100+ Linux servers using Bash scripts and Python, reducingcompliance time by 900+ hours",
-    "Optimized data ingestion workflows by streamlining upload channels, improving efficiency and reliability.",
-    "and lot more."
+    "Developed front-end features for a banking client’s application using React.",
+    "Reduced compliance time by 900+ hours by automating security hardening and configuration across 100+ Linux servers using Bash and Python.",
+    "Improved the efficiency and reliability of data ingestion by streamlining upload channels."
 ]
 
 [[params.experience]]
 company = "Qustac Technologies Pvt. Ltd"
 role = "Android Development Intern"
 period = "Mar 2020 – Jan 2021:  Mumbai, India"
-logo = "/images/company/dolor.png"
 description = "Engineered an Android application that employs TensorFlow Lite to perform real-time classification and automated handling of explicit imagery on mobile devices."
 responsibilities = [
     "Developed an Android application using Android Studio and Java, integrating TensorFlow Lite for real-time classification of explicit and non-explicit images on Android devices.",
     "Integrated a streamlined machine learning model to facilitate automatic actions upon detecting explicit images."
 ]
+
+[[params.projects]]
+title = "Charity Transport Web App"
+description = "Developing a web application to support day-to-day transportation and logistics for a dementia charity."
+tech = "React, AWS, RDS"
+image = "/images/projects/charity-transport.png"
 
 [[params.projects]]
 title = "MindIt"
@@ -229,6 +238,10 @@ link = "https://medium.com/@rayancr/linux-ssh-key-password-auth-for-users-stored
     url = "/thoughts/"
     weight = 4
   [[menu.main]]
+    name = "Books"
+    url = "/books/"
+    weight = 5
+  [[menu.main]]
     name = "Contact Me"
     url = "/contact/"
-    weight = 5
+    weight = 6

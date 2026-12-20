@@ -16,7 +16,7 @@
                 <p class="text-xl mb-6">{{ .Site.Params.description }}</p>
             </div>
             <!-- Social Icons - Moved to bottom for mobile -->
-            <div class="mt-8 md:mt-0 flex flex-wrap justify-center gap-3 md:absolute md:top-4 md:right-4 md:flex-nowrap md:justify-end md:mt-0">
+            <div class="mt-8 md:mt-0 flex flex-wrap justify-start gap-3 md:absolute md:top-4 md:right-4 md:flex-nowrap md:justify-end md:mt-0">
                 {{ with .Site.Params.x }}
                 <a href="{{ . }}" class="text-gray-400 hover:text-white bg-[#121212] p-2 rounded-md border border-gray-700 hover:border-gray-500 transition-all" target="_blank" rel="noopener noreferrer" aria-label="X">
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white" aria-hidden="true">
@@ -45,39 +45,46 @@
         <h2 class="text-3xl font-bold mb-6 relative">What I work with</h2>
         <div class="tech-list">
             <div class="tech-item">
-                <i class="devicon-python-plain text-2xl"></i>
-                <span class="text-lg">Python</span>
-            </div>
-            <div class="tech-item">
-                <i class="devicon-fastapi-plain text-2xl"></i>
-                <span class="text-lg">FastAPI</span>
-            </div>
-            <div class="tech-item">
-                <i class="devicon-react-original text-2xl"></i>
+                <i class="devicon-react-original text-2xl" aria-hidden="true"></i>
                 <span class="text-lg">React</span>
             </div>
             <div class="tech-item">
-                <i class="devicon-react-original text-2xl"></i>
+                <svg class="tech-ping-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="currentColor"/><path d="M7 16.5V7.5h1.3l7.5 9h-1.7L8.4 9.7v6.8zm8-9h1.4v6.4L15 12.2z" fill="#121212"/></svg>
+                <span class="text-lg">Next</span>
+            </div>
+            <div class="tech-item">
+                <i class="devicon-react-original text-2xl" aria-hidden="true"></i>
                 <span class="text-lg">React Native</span>
             </div>
             <div class="tech-item">
-                <i class="devicon-redis-plain text-2xl"></i>
+                <img src="{{ "images/tech/ping-identity.svg" | relURL }}" alt="Ping Identity" class="ping-wordmark">
+            </div>
+            <div class="tech-item">
+                <i class="devicon-fastapi-plain text-2xl" aria-hidden="true"></i>
+                <span class="text-lg">FastAPI</span>
+            </div>
+            <div class="tech-item">
+                <i class="devicon-python-plain text-2xl" aria-hidden="true"></i>
+                <span class="text-lg">Python</span>
+            </div>
+            <div class="tech-item">
+                <i class="devicon-redis-plain text-2xl" aria-hidden="true"></i>
                 <span class="text-lg">Redis</span>
             </div>
             <div class="tech-item">
-                <i class="devicon-mongodb-plain text-2xl"></i>      
+                <i class="devicon-mongodb-plain text-2xl" aria-hidden="true"></i>
                 <span class="text-lg">MongoDB</span>
             </div>
             <div class="tech-item">
-                <i class="devicon-microsoftsqlserver-plain text-2xl"></i>        
+                <i class="devicon-microsoftsqlserver-plain text-2xl" aria-hidden="true"></i>
                 <span class="text-lg">SQL</span>
             </div>
             <div class="tech-item">
-                <i class="devicon-apachekafka-original text-2xl"></i>
+                <i class="devicon-apachekafka-original text-2xl" aria-hidden="true"></i>
                 <span class="text-lg">Kafka</span>
             </div>
             <div class="tech-item">
-                <i class="devicon-azure-plain text-2xl"></i>
+                <i class="devicon-azure-plain text-2xl" aria-hidden="true"></i>
                 <span class="text-lg">Azure</span>
             </div>
         </div>
@@ -118,7 +125,21 @@
     transition: transform 0.3s ease;
 }
 
-.tech-item:hover i {
+.ping-wordmark {
+    width: 8rem;
+    height: 2rem;
+    object-fit: contain;
+}
+
+.tech-ping-icon {
+    width: 2rem;
+    height: 2rem;
+    flex: none;
+    transition: transform 0.3s ease;
+}
+
+.tech-item:hover i,
+.tech-item:hover .tech-ping-icon {
     transform: scale(1.1);
 }
 
@@ -142,6 +163,11 @@
         min-width: 1.75rem;
     }
     
+    .tech-ping-icon {
+        width: 1.75rem;
+        height: 1.75rem;
+    }
+
     .tech-item span {
         font-size: 1rem;
     }
