@@ -1,5 +1,16 @@
 [
   {
+    "title": "Agent Zigzag",
+    "author": "Ben Macintyre",
+    "image": "images/books/agent-zigzag.jpg",
+    "image_type": "cover",
+    "genres": [
+      "Biography & Memoir",
+      "Espionage & Crime",
+      "Politics & History"
+    ]
+  },
+  {
     "title": "Protocols",
     "author": "Andrew D. Huberman",
     "image": "images/books/protocols.jpg",
