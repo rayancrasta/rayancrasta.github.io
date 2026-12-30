@@ -88,6 +88,13 @@ tech = "React, AWS, RDS"
 image = "/images/projects/charity-transport.png"
 
 [[params.projects]]
+title = "Tokenomics"
+description = "A Mac app that shows where your AI coding tokens go. Tracks Claude Code, Copilot and Codex by project, work item, model and kind of work, all on your own machine."
+tech = "Go, TypeScript, Electron, Swift, SQLite, Supabase"
+image = "/images/projects/tokenomics.webp"
+link = "/tokenomics"
+
+[[params.projects]]
 title = "MindIt"
 description = "A lightweight ADO-style work tracker (Feature -> Story -> Task/Bug) usable via a Claude Code MCP server or a drag-and-drop web UI, with plain markdown files as the single source of truth."
 tech = "TypeScript, React, Vite, Tailwind, Node.js, MCP"

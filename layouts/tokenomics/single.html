@@ -1,0 +1,295 @@
+{{ define "main" }}
+{{ $repo := "https://github.com/rayancrasta/Tokenomics" }}
+<div class="w-full md:w-11/12 xl:w-4/5 max-w-6xl mx-auto px-4 md:px-8 py-12">
+    <!-- Hero -->
+    <section class="mb-20">
+        <div class="text-center mb-10">
+            <img src="{{ "images/tokenomics/icon.svg" | relURL }}" alt="" width="96" height="96" class="mx-auto mb-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 pb-1 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">
+                Tokenomics
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-6">
+                See where your AI coding tokens go
+            </p>
+            <p class="text-lg text-gray-400 max-w-3xl mx-auto mb-8">
+                A Mac app that reads the usage files Claude Code, Copilot and Codex already write, and shows what each project, feature and bug cost.
+            </p>
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="{{ $repo }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white/90 hover:bg-white text-black font-medium py-2.5 px-5 rounded-md transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    View on GitHub
+                </a>
+                <a href="#tour" class="inline-flex items-center border border-gray-700 hover:border-blue-500 text-gray-200 font-medium py-2.5 px-5 rounded-md transition-colors">
+                    See it in action
+                </a>
+            </div>
+            <p class="text-sm text-gray-500 mt-4">The repository is private for now and will open up soon.</p>
+        </div>
+        <a href="{{ "images/tokenomics/overview.webp" | relURL }}" class="block rounded-lg overflow-hidden border border-gray-700 hover:border-blue-500 transition-colors" aria-label="Open the full size screenshot">
+                    <img src="{{ "images/tokenomics/overview.webp" | relURL }}" alt="Overview page: 30 days of spend by tool, tokens, a recap of the last session and the top projects" width="1800" height="1108" class="w-full h-auto block">
+                </a>
+        <p class="text-sm text-gray-500 mt-3 text-center">Screenshots use demo data. Claude Code and Codex costs are estimates at API list prices, not a bill.</p>
+    </section>
+
+    <!-- Features -->
+    <section class="mb-20">
+        <h2 class="text-3xl font-bold mb-8 text-center">Key Features</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+                <div>
+                    <h3 class="text-lg font-semibold mb-1">Every tool in one place</h3>
+                    <p class="text-gray-400 text-sm">Claude Code, the GitHub Copilot CLI and Codex side by side, or one at a time.</p>
+                </div>
+            </div>
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" /></svg>
+                <div>
+                    <h3 class="text-lg font-semibold mb-1">Cost per work item</h3>
+                    <p class="text-gray-400 text-sm">Reads the item number from your branch name, so each feature and bug has its own total.</p>
+                </div>
+            </div>
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
+                <div>
+                    <h3 class="text-lg font-semibold mb-1">Kinds of work</h3>
+                    <p class="text-gray-400 text-sm">Splits spend into building, fixing, reviewing, planning, docs and tests, and more.</p>
+                </div>
+            </div>
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                <div>
+                    <h3 class="text-lg font-semibold mb-1">Long session alerts</h3>
+                    <p class="text-gray-400 text-sm">Shows when a session grew long and how much it re-read, and can suggest a handoff.</p>
+                </div>
+            </div>
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
+                <div>
+                    <h3 class="text-lg font-semibold mb-1">Local first</h3>
+                    <p class="text-gray-400 text-sm">Runs on your Mac with no account. The database holds counts and names, not your prompts or code.</p>
+                </div>
+            </div>
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 flex-shrink-0 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a4 4 0 00-5-3.87M9 20H4v-2a4 4 0 015-3.87m8-6.13a3 3 0 11-6 0 3 3 0 016 0zM9 10a3 3 0 11-6 0 3 3 0 016 0zm8 10v-2a5 5 0 00-10 0v2h10z" /></svg>
+                <div>
+                    <h3 class="text-lg font-semibold mb-1">Teams, if you want them</h3>
+                    <p class="text-gray-400 text-sm">Sync your devices and invite your team through a Supabase project that you own.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connectors -->
+    <section class="mb-20">
+        <h2 class="text-3xl font-bold mb-3 text-center">Connectors</h2>
+        <p class="text-gray-400 text-center max-w-2xl mx-auto mb-8">Nothing to change in how you work. Tokenomics reads what your tools leave on disk and adds the context around it.</p>
+        <div class="grid grid-cols-1 lg:grid-cols-[1fr_auto_1fr] gap-6 items-start">
+            <div>
+                <h3 class="text-lg font-semibold text-gray-300 mb-3">Your AI tools</h3>
+                <div class="space-y-3">
+                    <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 flex-shrink-0" viewBox="0 0 24 24" fill="#d97757" aria-hidden="true"><path fill-rule="evenodd" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>
+                        <div>
+                            <h4 class="font-semibold">Claude Code</h4>
+                            <p class="text-gray-400 text-sm">Tokens, model, branch and sub-agents for each message</p>
+                        </div>
+                    </div>
+                    <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 flex-shrink-0" viewBox="0 0 24 24" fill="#8957e5" aria-hidden="true"><path fill-rule="evenodd" d="M23.922 16.997C23.061 18.492 18.063 22.02 12 22.02 5.937 22.02.939 18.492.078 16.997A.641.641 0 0 1 0 16.741v-2.869a.883.883 0 0 1 .053-.22c.372-.935 1.347-2.292 2.605-2.656.167-.429.414-1.055.644-1.517a10.098 10.098 0 0 1-.052-1.086c0-1.331.282-2.499 1.132-3.368.397-.406.89-.717 1.474-.952C7.255 2.937 9.248 1.98 11.978 1.98c2.731 0 4.767.957 6.166 2.093.584.235 1.077.546 1.474.952.85.869 1.132 2.037 1.132 3.368 0 .368-.014.733-.052 1.086.23.462.477 1.088.644 1.517 1.258.364 2.233 1.721 2.605 2.656a.841.841 0 0 1 .053.22v2.869a.641.641 0 0 1-.078.256Zm-11.75-5.992h-.344a4.359 4.359 0 0 1-.355.508c-.77.947-1.918 1.492-3.508 1.492-1.725 0-2.989-.359-3.782-1.259a2.137 2.137 0 0 1-.085-.104L4 11.746v6.585c1.435.779 4.514 2.179 8 2.179 3.486 0 6.565-1.4 8-2.179v-6.585l-.098-.104s-.033.045-.085.104c-.793.9-2.057 1.259-3.782 1.259-1.59 0-2.738-.545-3.508-1.492a4.359 4.359 0 0 1-.355-.508Zm2.328 3.25c.549 0 1 .451 1 1v2c0 .549-.451 1-1 1-.549 0-1-.451-1-1v-2c0-.549.451-1 1-1Zm-5 0c.549 0 1 .451 1 1v2c0 .549-.451 1-1 1-.549 0-1-.451-1-1v-2c0-.549.451-1 1-1Zm3.313-6.185c.136 1.057.403 1.913.878 2.497.442.544 1.134.938 2.344.938 1.573 0 2.292-.337 2.657-.751.384-.435.558-1.15.558-2.361 0-1.14-.243-1.847-.705-2.319-.477-.488-1.319-.862-2.824-1.025-1.487-.161-2.192.138-2.533.529-.269.307-.437.808-.438 1.578v.021c0 .265.021.562.063.893Zm-1.626 0c.042-.331.063-.628.063-.894v-.02c-.001-.77-.169-1.271-.438-1.578-.341-.391-1.046-.69-2.533-.529-1.505.163-2.347.537-2.824 1.025-.462.472-.705 1.179-.705 2.319 0 1.211.175 1.926.558 2.361.365.414 1.084.751 2.657.751 1.21 0 1.902-.394 2.344-.938.475-.584.742-1.44.878-2.497Z"/></svg>
+                        <div>
+                            <h4 class="font-semibold">GitHub Copilot CLI</h4>
+                            <p class="text-gray-400 text-sm">Tokens and the AI credits you are billed</p>
+                        </div>
+                    </div>
+                    <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 flex-shrink-0" viewBox="0 0 24 24" fill="#3b82f6" aria-hidden="true"><path fill-rule="evenodd" d="M8.086.457a6.105 6.105 0 013.046-.415c1.333.153 2.521.72 3.564 1.7a.117.117 0 00.107.029c1.408-.346 2.762-.224 4.061.366l.063.03.154.076c1.357.703 2.33 1.77 2.918 3.198.278.679.418 1.388.421 2.126a5.655 5.655 0 01-.18 1.631.167.167 0 00.04.155 5.982 5.982 0 011.578 2.891c.385 1.901-.01 3.615-1.183 5.14l-.182.22a6.063 6.063 0 01-2.934 1.851.162.162 0 00-.108.102c-.255.736-.511 1.364-.987 1.992-1.199 1.582-2.962 2.462-4.948 2.451-1.583-.008-2.986-.587-4.21-1.736a.145.145 0 00-.14-.032c-.518.167-1.04.191-1.604.185a5.924 5.924 0 01-2.595-.622 6.058 6.058 0 01-2.146-1.781c-.203-.269-.404-.522-.551-.821a7.74 7.74 0 01-.495-1.283 6.11 6.11 0 01-.017-3.064.166.166 0 00.008-.074.115.115 0 00-.037-.064 5.958 5.958 0 01-1.38-2.202 5.196 5.196 0 01-.333-1.589 6.915 6.915 0 01.188-2.132c.45-1.484 1.309-2.648 2.577-3.493.282-.188.55-.334.802-.438.286-.12.573-.22.861-.304a.129.129 0 00.087-.087A6.016 6.016 0 015.635 2.31C6.315 1.464 7.132.846 8.086.457zm-.804 7.85a.848.848 0 00-1.473.842l1.694 2.965-1.688 2.848a.849.849 0 001.46.864l1.94-3.272a.849.849 0 00.007-.854l-1.94-3.393zm5.446 6.24a.849.849 0 000 1.695h4.848a.849.849 0 000-1.696h-4.848z"/></svg>
+                        <div>
+                            <h4 class="font-semibold">Codex</h4>
+                            <p class="text-gray-400 text-sm">Tokens and reasoning level, at API list prices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col lg:flex-row lg:self-center items-center justify-center gap-3 text-gray-500">
+                <span class="tk-line" aria-hidden="true"></span>
+                <div class="text-center">
+                    <img src="{{ "images/tokenomics/icon.svg" | relURL }}" alt="" width="80" height="80" class="mx-auto">
+                    <p class="text-gray-300 font-medium">Tokenomics</p>
+                    <p class="text-sm">on your Mac</p>
+                </div>
+                <span class="tk-line" aria-hidden="true"></span>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-gray-300 mb-3">The context around them</h3>
+                <div class="space-y-3">
+                    <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                        <i class="devicon-git-plain text-2xl text-orange-400" aria-hidden="true"></i>
+                        <div>
+                            <h4 class="font-semibold">Git</h4>
+                            <p class="text-gray-400 text-sm">Repository and branch, read locally</p>
+                        </div>
+                    </div>
+                    <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 flex-shrink-0" viewBox="0 0 24 24" fill="#0078d4" aria-hidden="true"><path fill-rule="evenodd" d="M0 8.877L2.247 5.91l8.405-3.416V.022l7.37 5.393L2.966 8.338v8.225L0 15.707zm24-4.45v14.651l-5.753 4.9-9.303-3.057v3.056l-5.978-7.416 15.057 1.798V5.415z"/></svg>
+                        <div>
+                            <h4 class="font-semibold">Azure DevOps</h4>
+                            <p class="text-gray-400 text-sm">Work item titles and types (optional)</p>
+                        </div>
+                    </div>
+                    <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-4 flex items-center gap-4">
+                        <i class="devicon-supabase-plain text-2xl text-green-400" aria-hidden="true"></i>
+                        <div>
+                            <h4 class="font-semibold">Supabase</h4>
+                            <p class="text-gray-400 text-sm">Device sync and teams, in your own project (optional)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour -->
+    <section id="tour" class="mb-20 scroll-mt-8">
+        <h2 class="text-3xl font-bold mb-10 text-center">See It in Action</h2>
+        <div class="space-y-16">
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-10 items-center">
+                <div class="lg:col-span-2">
+                    <h3 class="text-2xl font-semibold mb-3">What each feature cost</h3>
+                    <p class="text-gray-400 leading-relaxed">Every work item, ranked. Tokenomics matches a branch like <code class="text-gray-300">feature/1042-guest-checkout</code> to item 1042, adds up all its sessions across every tool, and shows its real title when Azure DevOps is connected. Jira-style keys work too, and you can try a rule before you save it.</p>
+                </div>
+                <div class="lg:col-span-3">
+                <a href="{{ "images/tokenomics/workitems.webp" | relURL }}" class="block rounded-lg overflow-hidden border border-gray-700 hover:border-blue-500 transition-colors" aria-label="Open the full size screenshot">
+                    <img src="{{ "images/tokenomics/workitems.webp" | relURL }}" alt="Work items page: each item with its type, project, share of spend, sessions, tokens and cost" width="1800" height="1108" loading="lazy" class="w-full h-auto block">
+                </a>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-10 items-center">
+                <div class="lg:col-span-2 lg:order-2">
+                    <h3 class="text-2xl font-semibold mb-3">How much is building, how much is fixing</h3>
+                    <p class="text-gray-400 leading-relaxed">Each message you send, and the work it led to, is sorted into a kind of work. See how much went on building against fixing, how that changes over time, and which items are behind it.</p>
+                </div>
+                <div class="lg:col-span-3">
+                <a href="{{ "images/tokenomics/analysis.webp" | relURL }}" class="block rounded-lg overflow-hidden border border-gray-700 hover:border-blue-500 transition-colors" aria-label="Open the full size screenshot">
+                    <img src="{{ "images/tokenomics/analysis.webp" | relURL }}" alt="Work analysis page: spend split into building, planning, fixing, docs and tests, git, reviewing and more" width="1800" height="1108" loading="lazy" class="w-full h-auto block">
+                </a>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-10 items-center">
+                <div class="lg:col-span-2">
+                    <h3 class="text-2xl font-semibold mb-3">Which model earns its price</h3>
+                    <p class="text-gray-400 leading-relaxed">Compare models across tools by cost, tokens and sessions, and see where each one is used most. Prices are kept up to date, and you can set your own.</p>
+                </div>
+                <div class="lg:col-span-3">
+                <a href="{{ "images/tokenomics/models.webp" | relURL }}" class="block rounded-lg overflow-hidden border border-gray-700 hover:border-blue-500 transition-colors" aria-label="Open the full size screenshot">
+                    <img src="{{ "images/tokenomics/models.webp" | relURL }}" alt="Models page: six models from three tools ranked by cost" width="1800" height="1116" loading="lazy" class="w-full h-auto block">
+                </a>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-10 items-center">
+                <div class="lg:col-span-2 lg:order-2">
+                    <h3 class="text-2xl font-semibold mb-3">Start fresh without losing the thread</h3>
+                    <p class="text-gray-400 leading-relaxed">Long sessions cost more, because every turn re-reads the whole conversation. Run <code class="text-gray-300">/handoff</code> to write a short note, then <code class="text-gray-300">/pickup</code> in a new session to carry on. It works in Claude Code and Codex, and a note from one can be picked up in the other.</p>
+                </div>
+                <div class="lg:col-span-3">
+                <a href="{{ "images/tokenomics/handoffs.webp" | relURL }}" class="block rounded-lg overflow-hidden border border-gray-700 hover:border-blue-500 transition-colors" aria-label="Open the full size screenshot">
+                    <img src="{{ "images/tokenomics/handoffs.webp" | relURL }}" alt="Handoffs page: a note with goal, state, decisions and next step, and a button to copy the pickup command" width="1800" height="1116" loading="lazy" class="w-full h-auto block">
+                </a>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-10 items-center">
+                <div class="lg:col-span-2">
+                    <h3 class="text-2xl font-semibold mb-3">Always in the menu bar</h3>
+                    <p class="text-gray-400 leading-relaxed">Today's tokens for each tool are one click away. When a session has grown long it can offer a handoff, and you can pause tracking whenever you like.</p>
+                </div>
+                <div class="lg:col-span-3 flex justify-center">
+                    <img src="{{ "images/tokenomics/menubar.webp" | relURL }}" alt="Menu bar popover: a long session suggestion and today's tokens for Claude Code, Copilot and Codex" width="640" height="876" loading="lazy" class="w-80 h-auto rounded-xl border border-gray-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy -->
+    <section class="mb-20">
+        <h2 class="text-3xl font-bold mb-8 text-center">Your Work Stays Yours</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-5">
+                <h3 class="text-lg font-semibold mb-2">Stored on your Mac</h3>
+                <p class="text-gray-400 text-sm">Token counts, costs, times, models, and the names of repositories and branches. Prompts, replies and code are not stored.</p>
+            </div>
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-5">
+                <h3 class="text-lg font-semibold mb-2">Off until you turn it on</h3>
+                <p class="text-gray-400 text-sm">Sync sends counts and names only. Work is sorted on your Mac by simple rules. If you choose the sharper AI sorting, short excerpts are sent to do it.</p>
+            </div>
+            <div class="bg-[#121212] border border-gray-700 rounded-lg hover:border-blue-500 transition-colors p-5">
+                <h3 class="text-lg font-semibold mb-2">Yours to take or delete</h3>
+                <p class="text-gray-400 text-sm">Pause tracking, export everything to CSV, back up, restore or delete, from the app. A settings page lists what leaves your Mac.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech stack -->
+    <section class="mb-20">
+        <h2 class="text-3xl font-bold mb-6">Technology Stack</h2>
+        <div class="flex flex-wrap gap-6 items-center">
+            <div class="flex items-center gap-2 px-3 py-2 bg-[#121212] border border-gray-700 rounded-lg hover:border-gray-500 transition-colors">
+                <i class="devicon-go-original-wordmark text-2xl text-gray-300" aria-hidden="true"></i>
+                <span class="text-gray-300 font-medium">Go</span>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 bg-[#121212] border border-gray-700 rounded-lg hover:border-gray-500 transition-colors">
+                <i class="devicon-typescript-plain text-2xl text-gray-300" aria-hidden="true"></i>
+                <span class="text-gray-300 font-medium">TypeScript</span>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 bg-[#121212] border border-gray-700 rounded-lg hover:border-gray-500 transition-colors">
+                <i class="devicon-electron-original text-2xl text-gray-300" aria-hidden="true"></i>
+                <span class="text-gray-300 font-medium">Electron</span>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 bg-[#121212] border border-gray-700 rounded-lg hover:border-gray-500 transition-colors">
+                <i class="devicon-swift-plain text-2xl text-gray-300" aria-hidden="true"></i>
+                <span class="text-gray-300 font-medium">Swift</span>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 bg-[#121212] border border-gray-700 rounded-lg hover:border-gray-500 transition-colors">
+                <i class="devicon-sqlite-plain text-2xl text-gray-300" aria-hidden="true"></i>
+                <span class="text-gray-300 font-medium">SQLite</span>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 bg-[#121212] border border-gray-700 rounded-lg hover:border-gray-500 transition-colors">
+                <i class="devicon-supabase-plain text-2xl text-gray-300" aria-hidden="true"></i>
+                <span class="text-gray-300 font-medium">Supabase</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Get it -->
+    <section class="text-center bg-[#121212] border border-gray-700 rounded-lg p-8 md:p-10">
+        <h2 class="text-3xl font-bold mb-3">Get Tokenomics</h2>
+        <p class="text-gray-400 max-w-2xl mx-auto mb-6">Built for macOS. The background service also runs on Linux and WSL. Code and setup steps will be on GitHub when the repository opens.</p>
+        <a href="{{ $repo }}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white/90 hover:bg-white text-black font-medium py-2.5 px-5 rounded-md transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    View on GitHub
+                </a>
+    </section>
+</div>
+
+<style>
+.bg-clip-text {
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.tk-line {
+    flex: none;
+    width: 0;
+    height: 2rem;
+    border-left: 2px dashed #4b5563;
+}
+
+@media (min-width: 1024px) {
+    .tk-line {
+        width: 2rem;
+        height: 0;
+        border-left: 0;
+        border-top: 2px dashed #4b5563;
+    }
+}
+</style>
+{{ end }}
